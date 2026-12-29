@@ -11,15 +11,15 @@ Référentiels : [RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/) (versi
 Il faut [Node.js](https://nodejs.org) 20 ou plus, et git. Puis, dans un terminal :
 
 ```sh
-npx github:Evbrs/a11y-lab monsite.fr
+npx --allow-git=root github:Evbrs/a11y-lab monsite.fr
 ```
 
-C'est tout. Au premier lancement, l'outil télécharge son navigateur. Il trouve ensuite 5 pages du site, les audite et ouvre le rapport.
+C'est tout. (`--allow-git=root` autorise npm à prendre l'outil directement sur GitHub : les versions récentes le refusent sinon.) Au premier lancement, l'outil télécharge son navigateur. Il trouve ensuite 5 pages du site, les audite et ouvre le rapport.
 
 Pas de site sous la main ? Essaie la démo, un petit site piégé :
 
 ```sh
-npx github:Evbrs/a11y-lab --demo
+npx --allow-git=root github:Evbrs/a11y-lab --demo
 ```
 
 > **Attention :** l'outil clique et tape dans les pages. Lance-le sur ton site, ou avec l'accord de son propriétaire. Par défaut, il bloque les envois de données au serveur (tout sauf GET, HEAD et OPTIONS). Les WebSockets et les liens qui agissent en GET ne sont pas bloqués.
@@ -41,9 +41,9 @@ npx github:Evbrs/a11y-lab --demo
 ## Options
 
 ```sh
-npx github:Evbrs/a11y-lab monsite.fr --pages 10              # plus de pages
-npx github:Evbrs/a11y-lab monsite.fr monsite.fr/contact      # exactement ces pages
-npx github:Evbrs/a11y-lab localhost:3000                     # site en développement
+npx --allow-git=root github:Evbrs/a11y-lab monsite.fr --pages 10              # plus de pages
+npx --allow-git=root github:Evbrs/a11y-lab monsite.fr monsite.fr/contact      # exactement ces pages
+npx --allow-git=root github:Evbrs/a11y-lab localhost:3000                     # site en développement
 ```
 
 | Option | Effet |
@@ -59,7 +59,7 @@ Chaque audit donne trois fichiers : `.html` à lire, `.md` à coller dans un tic
 
 ```yaml
 - run: npx --yes playwright install-deps chromium
-- run: npx --yes github:Evbrs/a11y-lab https://monsite.fr --ci
+- run: npx --yes --allow-git=root github:Evbrs/a11y-lab https://monsite.fr --ci
 ```
 
 ### Avec Claude Code
