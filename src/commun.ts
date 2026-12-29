@@ -92,7 +92,8 @@ export async function trouveControles(page: Page, nom: RegExp): Promise<{ sel: s
   const tous = await liste(),
     bons = tous.filter((b) => nom.test(b.nom));
   if (bons.length) return bons;
-  for (const b of tous.slice(0, 8)) {
+  // Se déconnecter en route ferait auditer la page de connexion.
+  for (const b of tous.filter((x) => !/(log ?-?out|sign ?-?out|déconne|deconne|quitter)/i.test(x.nom)).slice(0, 8)) {
     await page
       .locator(b.sel)
       .click({ timeout: 800 })

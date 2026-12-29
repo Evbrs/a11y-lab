@@ -1,6 +1,8 @@
+import type { Request } from 'playwright';
 import { NOMME, type Constat, type Sonde } from '../commun.js';
 
 const H20 = 20 * 3600;
+const FIN_PAS_FINS = 40 * 60;
 const PROLONGE = /(prolong|rester|continuer|encore|plus de temps|extend|stay|continue|more time|keep)/i;
 const LIMITE = /(expir|délai|temps écoulé|session (terminée|close|ended)|time.?out|timed out|déconnect|logged out)/i;
 
@@ -9,7 +11,7 @@ export const temps: Sonde = {
   nom: 'temps',
   tests: ['13.1.1', '13.1.2', '13.1.3', '13.1.4', '13.1.5'],
   async lance(ctx, url) {
-    const essai = async (prolonger: boolean) => {
+    const essai = async (prolonger: boolean, pasFins: boolean) => {
       const page = await ctx.newPage();
       page.on('dialog', (d) => void d.dismiss().catch(() => {}));
       await page.clock.install();
@@ -46,16 +48,33 @@ export const temps: Sonde = {
             texte: document.body.innerText,
           };
         });
+      const parties = new Set<Request>();
+      let attente = 0;
+      page.on('request', (r) => {
+        if (/^(fetch|xhr)$/.test(r.resourceType())) parties.add(r);
+      });
+      page.on('requestfinished', (r) => parties.delete(r));
+      page.on('requestfailed', (r) => parties.delete(r));
       const debut = await lit();
       let t = 0,
         avert: { a: number; nom: string } | null = null,
         clics = 0,
         fin: { a: number; quoi: string } | null = null;
       // Pas fins pendant 40 min, là où vivent les sessions ; puis des sauts jusqu'à 20 h.
-      const pas = [...Array<number>(24).fill(5), ...Array<number>(76).fill(30), ...Array<number>(39).fill(1800)];
+      const pas = [
+        ...Array<number>(24).fill(5),
+        ...Array<number>(76).fill(30),
+        ...(pasFins ? Array<number>(1160).fill(60) : Array<number>(39).fill(1800)),
+      ];
       for (const s of pas) {
-        await (s > 60 ? page.clock.fastForward(s * 1000) : page.clock.runFor(s * 1000));
+        parties.clear();
+        await (s >= 60 ? page.clock.fastForward(s * 1000) : page.clock.runFor(s * 1000));
         t += s;
+        // Une session se prolonge souvent par un échange avec le serveur : on lui laisse le temps de répondre.
+        for (const d = Date.now(); parties.size && Date.now() - d < 500 && attente < 10000;) {
+          await new Promise((r) => setTimeout(r, 10));
+          attente += 10;
+        }
         if (nav) {
           fin = { a: t, quoi: `la page part vers ${nav}` };
           break;
@@ -89,7 +108,10 @@ export const temps: Sonde = {
       return { metas, avert, clics, fin, t };
     };
     const out: Constat[] = [];
-    const un = await essai(false);
+    let un = await essai(false, false);
+    // Un grand saut ressemble à un ordinateur en veille : la page n'a pas pu prolonger sa session. On confirme pas à pas.
+    const tardif = (un.fin?.a ?? 0) > FIN_PAS_FINS;
+    if (tardif) un = await essai(false, true);
     for (const m of un.metas) {
       // Seule la première balise valide compte pour le navigateur ; un délai de 0 est immédiat.
       const r = /^\s*(\d+)(?:\.\d*)?\s*(?:[;,\s]\s*(?:url\s*=\s*)?(.*))?$/i.exec(m);
@@ -112,7 +134,7 @@ export const temps: Sonde = {
     if (!un.avert)
       return [{ test: test(un.fin.quoi), verdict: 'échec', cible: 'page', preuve: `après ${delai}, sans avertissement : ${un.fin.quoi}` }];
     const marge = un.fin.a - un.avert.a;
-    const deux = await essai(true);
+    const deux = await essai(true, tardif);
     const repousse = !deux.fin || deux.fin.a >= un.fin.a * 2;
     out.push({
       test: test(un.fin.quoi),

@@ -22,7 +22,7 @@ Pas de site sous la main ? Essaie la démo, un petit site piégé :
 npx --allow-git=root github:Evbrs/a11y-lab --demo
 ```
 
-> **Attention :** l'outil clique et tape dans les pages. Lance-le sur ton site, ou avec l'accord de son propriétaire. Par défaut, il bloque les envois de données au serveur (tout sauf GET, HEAD et OPTIONS). Les WebSockets et les liens qui agissent en GET ne sont pas bloqués.
+> **Attention :** l'outil clique et tape dans les pages. Lance-le sur ton site, ou avec l'accord de son propriétaire. Par défaut, il bloque les envois de données au serveur (tout sauf GET, HEAD, OPTIONS et les lectures GraphQL). Les WebSockets et les liens qui agissent en GET ne sont pas bloqués.
 
 ## Ce qu'il vérifie
 
@@ -38,6 +38,22 @@ npx --allow-git=root github:Evbrs/a11y-lab --demo
 
 **Ce qu'il ne fait pas :** nos essais couvrent 22 des 292 tests du RGAA 5. Le rapport liste les critères qu'il reste à contrôler à la main. Un rapport sans défaut n'est donc pas une preuve de conformité.
 
+## Pages derrière une connexion
+
+```sh
+npx --allow-git=root github:Evbrs/a11y-lab monsite.fr/compte --connexion
+```
+
+Une fenêtre s'ouvre. Connecte-toi comme d'habitude, double authentification comprise, puis va sur la page à auditer. Appuie sur Entrée dans le terminal, ou ferme la fenêtre : l'audit reprend ta session. L'outil ne te demande jamais ton mot de passe, et la session est oubliée à la fin.
+
+- **Utilise un compte de test.** Les essais cliquent dans la page, et le rapport peut citer ce qu'elle affiche.
+- **Déconnexion :** les liens et boutons « Se déconnecter » reconnus sont évités. Si la session se ferme quand même, l'outil le détecte et le dit, au lieu d'auditer la page de connexion.
+- **Session prolongée par le serveur :** si l'outil signale une limite de temps à vérifier, autorise l'adresse qui prolonge la session, par exemple `--autoriser /auth/refresh`.
+- **Pour éviter de se reconnecter à chaque fois :** `--connexion --session session.json` garde la session, puis `--session session.json` la réutilise tant qu'elle est valable. Ce fichier donne accès au compte : ne le partage pas et ne le mets pas dans git.
+- **Préproduction protégée par un mot de passe du navigateur :** `https://nom:motdepasse@preprod.monsite.fr`. Le mot de passe n'apparaît pas dans le rapport, mais il reste dans l'historique de ton terminal.
+
+Certains services, comme Google, peuvent refuser la connexion depuis une fenêtre pilotée. Passe alors par un compte avec identifiant et mot de passe.
+
 ## Options
 
 ```sh
@@ -51,6 +67,9 @@ npx --allow-git=root github:Evbrs/a11y-lab localhost:3000                     # 
 | `--pages <n>` | nombre de pages à trouver, 5 par défaut |
 | `--sortie <dossier>` | où écrire les rapports, `rapports-a11y` par défaut |
 | `--ci` | code de sortie 1 s'il y a un défaut, et le rapport ne s'ouvre pas |
+| `--connexion` | ouvre une fenêtre pour te connecter avant l'audit |
+| `--session <fichier>` | garde ou réutilise une session |
+| `--autoriser <texte>` | permet les envois vers les adresses qui contiennent ce texte |
 | `--autoriser-envois` | laisse la page écrire sur le serveur : site de test seulement |
 
 Chaque audit donne trois fichiers : `.html` à lire, `.md` à coller dans un ticket, `.json` pour tes scripts (tous les constats).
@@ -92,6 +111,7 @@ git clone https://github.com/Evbrs/a11y-lab && cd a11y-lab
 npm install
 npm run demo     # auditer le site piégé
 npm run banc     # 53 cas de contrôle, environ 30 secondes
+npm run banc:session   # faux site à connexion
 ```
 
 Une fausse alerte ou un défaut manqué ? [Ouvre un ticket](https://github.com/Evbrs/a11y-lab/issues) avec le bout de page concerné. Chaque cas corrigé rejoint le banc de contrôle (`src/banc/cas.ts`).

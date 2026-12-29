@@ -15,6 +15,8 @@ jobs:
       - run: npx playwright install --with-deps --only-shell chromium
       - name: Banc de contrôle (53 cas)
         run: npm run banc
+      - name: Pages derrière une connexion
+        run: node dist/banc/session.js
       - name: Démo (elle doit trouver des défauts)
         run: |
           code=0; node dist/cli.js --demo --ci || code=$?

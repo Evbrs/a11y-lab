@@ -82,6 +82,8 @@ export function markdown(a: Audit, liste: Critere[] | null): string {
     `${new Date(a.date).toLocaleString('fr-FR')}, a11y-lab ${a.version}, ${pluriel(a.pages.length, 'page')}.`,
     `RGAA 5 (bêta) : ${s.tests.length} tests examinés par les sondes sur ${NB_TESTS}. ${LIMITES}`,
     '',
+    ...(alerte(a) ? [`**${alerte(a)}**`, ''] : []),
+    ...(a.connecte ? [PRIVE, ''] : []),
     '## Pages',
     '',
     ...a.pages.map((p) => `- ${p}`),
@@ -112,6 +114,12 @@ export function markdown(a: Audit, liste: Critere[] | null): string {
       : []),
   ].join('\n');
 }
+
+const alerte = (a: Audit): string =>
+  a.sessionPerdue.length
+    ? `La session s’est fermée pendant l’audit : les résultats de ces pages sont à refaire (${a.sessionPerdue.join(', ')}).`
+    : '';
+const PRIVE = 'Audit fait avec un compte connecté : ce rapport peut citer des textes privés. Relis-le avant de le partager.';
 
 const h = (t: string) => t.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
 const lien = (url: string, texte: string) => (/^https?:\/\//.test(url) ? `<a href="${h(url)}">${h(texte)}</a>` : h(texte));
@@ -176,6 +184,7 @@ export function html(a: Audit, liste: Critere[] | null): string {
 <header><h1>Audit d’accessibilité de ${h(hote)}</h1>
 <p class="doux">${h(new Date(a.date).toLocaleString('fr-FR', { dateStyle: 'long', timeStyle: 'short' }))}, a11y-lab ${h(a.version)}</p></header>
 <main id="contenu" tabindex="-1">
+${alerte(a) ? `<p class="rouge"><strong>${h(alerte(a))}</strong></p>` : ''}${a.connecte ? `<p>${PRIVE}</p>` : ''}
 <ul class="chiffres"><li><strong class="${nbEchecs ? 'rouge' : ''}">${nbEchecs}</strong>à corriger</li><li><strong class="${nbDoutes ? 'ambre' : ''}">${nbDoutes}</strong>à vérifier</li><li><strong class="vert">${s.sains.length}</strong>sans défaut détecté</li></ul>
 <p>${s.tests.length} tests du RGAA 5 (bêta) examinés par les sondes sur ${NB_TESTS}, plus les règles automatiques d’axe. ${LIMITES}</p>
 <details><summary>${pluriel(a.pages.length, 'page examinée', 'pages examinées')}</summary><ul>${a.pages.map((p) => `<li>${lien(p, p)}</li>`).join('')}</ul></details>

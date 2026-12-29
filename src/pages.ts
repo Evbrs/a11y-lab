@@ -1,5 +1,7 @@
 import type { BrowserContext } from 'playwright';
+import { Connexion } from './audit.js';
 import { ouvre } from './commun.js';
+import { renvoyee } from './session.js';
 
 const FICHIER = /\.(pdf|zip|docx?|xlsx?|pptx?|csv|ics|xml|rss|json|txt|jpe?g|png|gif|svg|webp|avif|mp[34]|webm|dmg|exe)$/i;
 /** Suivre ces liens peut agir (se déconnecter, supprimer, acheter) : on ne les choisit jamais tout seul. */
@@ -54,10 +56,11 @@ export function choisit(depart: string, liens: string[], nombre: number): string
 }
 
 export async function trouvePages(ctx: BrowserContext, depart: string, nombre: number): Promise<string[]> {
-  if (nombre <= 1) return [depart];
   const page = await ouvre(ctx, depart);
   try {
-    await page.waitForLoadState('networkidle', { timeout: 4000 }).catch(() => {});
+    const ailleurs = await renvoyee(page, depart);
+    if (ailleurs) throw new Connexion(ailleurs);
+    if (nombre <= 1) return [depart];
     return choisit(
       page.url(),
       await page.evaluate(() => [...document.querySelectorAll<HTMLAnchorElement>('a[href]')].map((a) => a.href)),

@@ -38,6 +38,11 @@ L'essai sur deux vrais sites a révélé deux défauts invisibles sur les bancs 
 
 Écarts restants avec le W3C : redirection `<meta>` après plus de 20 h (le RGAA 13.1.2 la veut immédiate) ; contenu animé seul sur sa page (le RGAA ne prévoit pas l'exception) ; deux boutons qui se renvoient le focus (le W3C admet la sortie vers le navigateur) ; réglage de raccourci caché derrière « Open modal » (classé « à vérifier »).
 
+## Pages derrière une connexion (30/12/2026)
+Le banc `banc:session` monte un faux site avec les pièges d'un audit connecté : déconnexion par lien et par bouton, jeton gardé dans l'onglet, session prolongée par un envoi, page de connexion à la même adresse. Il vérifie que les pages privées sont vraiment auditées, qu'aucune écriture n'atteint le serveur et qu'aucun secret n'arrive dans les résultats.
+
+Il a révélé un défaut de la sonde « temps » : ses sauts de 30 minutes ressemblaient à un ordinateur en veille, et un site qui prolonge correctement sa session était accusé à tort. Un constat tardif est maintenant confirmé minute par minute.
+
 ## Refaire les mesures
 ```sh
 npm install

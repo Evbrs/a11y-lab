@@ -3,3 +3,4 @@ dist
 act
 rapports
 rapports-a11y
+session*.json
