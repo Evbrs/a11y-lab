@@ -1,0 +1,426 @@
+[
+ {
+  "id": "piege-tab",
+  "test": "12.8.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir"
+ },
+ {
+  "id": "piege-fenetre-sans-sortie",
+  "test": "12.8.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir"
+ },
+ {
+  "id": "piege-au-depart",
+  "test": "12.8.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir"
+ },
+ {
+  "id": "editeur-echap-annonce",
+  "test": "12.8.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "on n’en sort qu’avec Escape, et la page l’annonce"
+ },
+ {
+  "id": "fenetre-native",
+  "test": "12.8.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "on en sort avec Tab ou Maj+Tab"
+ },
+ {
+  "id": "focus-efface",
+  "test": "10.5.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "aucun pixel ne change à la prise de focus"
+ },
+ {
+  "id": "focus-efface-lien",
+  "test": "10.5.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "aucun pixel ne change à la prise de focus"
+ },
+ {
+  "id": "focus-fond",
+  "test": "10.5.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "1016 pixels changent nettement, 21 à peine"
+ },
+ {
+  "id": "focus-natif",
+  "test": "10.5.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "168 pixels changent nettement, 164 à peine"
+ },
+ {
+  "id": "masque-bandeau",
+  "test": "10.6.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "au focus, les 15 points testés sont recouverts par un autre élément"
+ },
+ {
+  "id": "masque-pied-fixe",
+  "test": "10.6.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "au focus, les 15 points testés sont recouverts par un autre élément"
+ },
+ {
+  "id": "masque-marge",
+  "test": "10.6.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "15 points visibles sur 15"
+ },
+ {
+  "id": "focus-redirige",
+  "test": "7.4.2",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "la prise de focus mène à http://banc.test/autre"
+ },
+ {
+  "id": "focus-ouvre-fenetre",
+  "test": "7.4.2",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "une fenêtre s’ouvre dès la prise de focus"
+ },
+ {
+  "id": "focus-aide",
+  "test": "7.4.2",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "la prise de focus ne change rien au contexte"
+ },
+ {
+  "id": "session-30min",
+  "test": "13.1.5",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "après 30 min, sans avertissement : tous les contrôles de départ ont disparu ou sont désactivés"
+ },
+ {
+  "id": "session-redirige",
+  "test": "13.1.3",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "après 15 min, sans avertissement : la page a été remplacée"
+ },
+ {
+  "id": "session-avertit-trop-tard",
+  "test": "13.1.5",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "après 10 min, sans avertissement : tous les contrôles de départ ont disparu ou sont désactivés"
+ },
+ {
+  "id": "session-faux-bouton",
+  "test": "13.1.5",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "avertissement 120 s avant la fin (10 min) ; en activant ce bouton, la limite n’est pas repoussée"
+ },
+ {
+  "id": "session-prolongeable",
+  "test": "13.1.5",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "avertissement 120 s avant la fin (10 min) ; en activant ce bouton, la limite est repoussée"
+ },
+ {
+  "id": "horloge",
+  "test": "13.1.5",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "20 heures simulées, rien n’est retiré à l’utilisateur"
+ },
+ {
+  "id": "meta-refresh",
+  "test": "13.1.1",
+  "defaut": true,
+  "axe": "échec",
+  "labo": "échec",
+  "preuve": "rafraîchissement après 300 s"
+ },
+ {
+  "id": "defilement-css",
+  "test": "13.9.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "le mouvement continue après 5 s ; aucun bouton pour l’arrêter"
+ },
+ {
+  "id": "carrousel-js",
+  "test": "13.9.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "le mouvement continue après 5 s ; aucun bouton pour l’arrêter"
+ },
+ {
+  "id": "pause-factice",
+  "test": "13.9.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "le mouvement continue après 5 s ; « Pause » ne l’arrête pas"
+ },
+ {
+  "id": "pause-reelle",
+  "test": "13.9.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment"
+ },
+ {
+  "id": "animation-courte",
+  "test": "13.9.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "plus rien ne bouge après 5 secondes"
+ },
+ {
+  "id": "flash-grand",
+  "test": "13.8.3",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "6 flashs par seconde sur 505600 px² (limite : 3 par seconde ou 21 824 px²)"
+ },
+ {
+  "id": "flash-petit",
+  "test": "13.8.3",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "6 flashs par seconde sur 3600 px² (limite : 3 par seconde ou 21 824 px²)"
+ },
+ {
+  "id": "flash-lent",
+  "test": "13.8.3",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "au plus 1 flash par seconde"
+ },
+ {
+  "id": "raccourci-s",
+  "test": "12.9.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "agit sans focus sur un composant, et aucun réglage trouvé ne la désactive"
+ },
+ {
+  "id": "raccourci-focus",
+  "test": "12.9.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "agit sans focus sur un composant, et aucun réglage trouvé ne la désactive"
+ },
+ {
+  "id": "raccourci-ctrl",
+  "test": "12.9.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "48 touches essayées seules, aucune ne déclenche quoi que ce soit"
+ },
+ {
+  "id": "raccourci-desactivable",
+  "test": "12.9.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "un réglage désactive vraiment ces raccourcis"
+ },
+ {
+  "id": "appui-supprime",
+  "test": "13.14.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "l’action part dès l’appui et reste faite quand on relâche ailleurs"
+ },
+ {
+  "id": "appui-pointeur",
+  "test": "13.14.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "l’action part dès l’appui et reste faite quand on relâche ailleurs"
+ },
+ {
+  "id": "appui-annule",
+  "test": "13.14.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "relâcher hors de la cible annule l’action"
+ },
+ {
+  "id": "appui-clic",
+  "test": "13.14.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "relâcher hors de la cible annule l’action"
+ },
+ {
+  "id": "contraste-degrade",
+  "test": "3.2.1",
+  "defaut": true,
+  "axe": "à vérifier",
+  "labo": "échec",
+  "preuve": "contraste mesuré de 2.52 à 19.91 selon l’endroit, minimum exigé 4.5"
+ },
+ {
+  "id": "contraste-image",
+  "test": "3.2.1",
+  "defaut": true,
+  "axe": "à vérifier",
+  "labo": "échec",
+  "preuve": "contraste mesuré de 1.36 à 1.36 selon l’endroit, minimum exigé 4.5"
+ },
+ {
+  "id": "contraste-degrade-sombre",
+  "test": "3.2.1",
+  "defaut": false,
+  "axe": "à vérifier",
+  "labo": "conforme",
+  "preuve": "contraste mesuré de 15.72 à 20.75 selon l’endroit, minimum exigé 4.5"
+ },
+ {
+  "id": "contraste-voile",
+  "test": "3.2.1",
+  "defaut": false,
+  "axe": "à vérifier",
+  "labo": "conforme",
+  "preuve": "contraste mesuré de 13.77 à 13.97 selon l’endroit, minimum exigé 4.5"
+ },
+ {
+  "id": "texte-lecteur-ecran",
+  "test": "3.2.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5"
+ },
+ {
+  "id": "masque-defilement-anime",
+  "test": "10.6.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "au focus, les 15 points testés sont recouverts par un autre élément"
+ },
+ {
+  "id": "lien-couleur",
+  "test": "3.1.7",
+  "defaut": true,
+  "axe": "échec",
+  "labo": "échec",
+  "preuve": "signalé par la seule couleur ; contraste avec le texte 2.50 (3 exigé), indice au survol : non, au focus : oui"
+ },
+ {
+  "id": "lien-couleur-contraste-sans-survol",
+  "test": "3.1.7",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "signalé par la seule couleur ; contraste avec le texte 4.88 (3 exigé), indice au survol : non, au focus : oui"
+ },
+ {
+  "id": "lien-couleur-complet",
+  "test": "3.1.7",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "signalé par la seule couleur ; contraste avec le texte 4.88 (3 exigé), indice au survol : oui, au focus : oui"
+ },
+ {
+  "id": "lien-souligne",
+  "test": "3.1.7",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "le lien se distingue autrement que par la couleur"
+ },
+ {
+  "id": "nav-ordre",
+  "test": "12.2.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "« offres » et « contact » sont inversés par rapport à http://banc.test/p0"
+ },
+ {
+  "id": "nav-place",
+  "test": "12.2.1",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "la navigation passe de (8, 8) à (508, 396)"
+ },
+ {
+  "id": "nav-sous-menu",
+  "test": "12.2.1",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "même place, même ordre"
+ },
+ {
+  "id": "aide-deplacee",
+  "test": "12.3.2",
+  "defaut": true,
+  "axe": "rien",
+  "labo": "échec",
+  "preuve": "l’aide a changé de côté par rapport à « accueil »"
+ },
+ {
+  "id": "aide-stable",
+  "test": "12.3.2",
+  "defaut": false,
+  "axe": "rien",
+  "labo": "conforme",
+  "preuve": "même ordre relatif"
+ }
+]

@@ -1,0 +1,857 @@
+[
+ {
+  "regle": "bc659a",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "redirection après 0 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/49d79a4e4e4a994a8eb7cf2eaf59c99d2251cac5.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "redirection après 0 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/d48be8e9b638b9c27714cb3118a335376ed65f0f.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "redirection après 72001 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/b5ca868de7980f6944142ecdb849f47ad2cdfb5c.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "rafraîchissement après 30 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/56857820788db21498e95a5cbba65d59a9a2b892.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Failed Example 2",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "redirection après 30 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/96c7657d21888cd05edd297d44a8fd554b21c908.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Failed Example 3",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "redirection après 5 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/b2e7f3e00ffce0a2a1078f860452814e6445445d.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Failed Example 4",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "redirection après 72000 s",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/5d4d5b214459c8a0779600ab39a5668003271c62.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/48a600254c0883cd5a72471420b1ac5a532ca6c3.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/4dffd30573a924ad0158d813733e029aac160194.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 3",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/a05aeffa53890c3ed9fd9cefa544eb1071497de5.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 4",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/a8c47bb26867342e83342645507fb766648799d7.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 5",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/ca4a053f47b6e322ad6de680fdabd05f651bf49b.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 6",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/b42a3a108d5d0f65258cd8157eb0011b78ce9253.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 7",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/0bf30cdf02ff26dfca5aa705b7023227da221e05.html"
+ },
+ {
+  "regle": "bc659a",
+  "titre": "Inapplicable Example 8",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/bc659a/8ce8198a1e6907ae25eb957eb0a5a99e719131a1.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "356 pixels changent nettement, 8 à peine",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/52be6331dc0978990a8b806a9a4a84bf738a43e1.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "302 pixels changent nettement, 10 à peine",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/95cf4fdf26825900e91a30eaf6c2235516db79f9.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "968 pixels changent nettement, 127 à peine",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b44aa294df6f0de62f11f6ae732087d92c90b448.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "512 pixels changent nettement, 0 à peine",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/dd9628d86628e285fe99ce98efdacbe441c20ca5.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "aucun pixel ne change à la prise de focus",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/f1c9efb4c8d1b5f7870c693bce2e6ca046dd768d.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/90789ad82a761b7697418e8cb403db103f0925a2.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/b12f1f45eef29c30197ca3bda79d793cd90eeadd.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 12.63 à 12.63 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/fd406bedf0bb3bdc4c2a718f49a3dd0f7aaa7556.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "à vérifier",
+  "preuve": "contraste mesuré de 5.40 à 12.24 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/ab4691ef474d6263e9ceec824f07faa51a30112e.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "à vérifier",
+  "preuve": "contraste mesuré de 8.99 à 12.96 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/dc170fd015758b62d8e0141e086893a116ee724e.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 7.84 à 12.17 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/319a465113950b03502709ab573edf7deab59908.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 5",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 3.66 à 3.66 selon l’endroit, minimum exigé 3",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/04344f745bd9bad51292748e7893f146c045aae4.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 6",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 3.66 à 3.66 selon l’endroit, minimum exigé 3",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/aed692e9f0a1be5c87ef1de56afa8e23e14cc3ba.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 7",
+  "attendu": "passed",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/2845a8409b1c07caa856d1bfbf42ed244b0de9c2.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 8",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/c7c09c1019dcf1d1c67183001b4d459dee7a87ff.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 9",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 12.63 à 12.63 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/66a3ba7bc0027a9556596e3c378c926a537c1901.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 10",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 9.40 à 9.40 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/173cb00f20c52f35970c322dedf7bc11450b70c1.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 11",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/668856825e6d3b4e480005acf97723c7b1004ba3.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 2.32 à 2.32 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/eaf0a926896f045a498073da42ea6263a4d6d36c.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 2",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "à vérifier",
+  "preuve": "contraste mesuré de 1.05 à 2.25 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/e8f3acb1dc814b8b815c69b7150cdea67d5bd98e.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 3",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "à vérifier",
+  "preuve": "contraste mesuré de 1.08 à 2.70 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/41afaa9b33287aba9c608c3466e2b164f57a02ed.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 4",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 2.12 à 2.12 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7b27adc8d5a8f07dca43b0f90806f40bc2a1b15b.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 5",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 2.11 à 2.11 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7507c8139cfda2c482c394fe00aaaf69e15acabb.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 6",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 2.32 à 2.32 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/b1a65bd18381a1ea4ad3077fd98c50368947012c.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 7",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "à vérifier",
+  "preuve": "contraste mesuré de 2.30 à 4.23 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/bf47c65f2854b6ac100a6f700d354b243b069231.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 8",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/308839f424ef1d9dbb5aab0cd9079827ecb00895.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 9",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/a7d34d6d1dad765c7e444d3c3f63b18ca4742e9e.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 10",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/19123c99ec390011b87736827720d5e1e794bad2.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/2347a45232c34aa309087ed099f4781cd70b5b1e.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/dbd2374952b96375369afe2a012bfbadd182bf6b.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 3",
+  "attendu": "inapplicable",
+  "labo": "à vérifier",
+  "axe": "à vérifier",
+  "preuve": "texte présent dans le code mais aucun pixel visible",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/fc92e273e09ad225227f488e3a016fd8d4aad10c.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 4",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "à vérifier",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/881897444deae644139c4b799b8eeb4b4b764c2a.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 5",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/20f9cd78dd0fa87ee8d40ea3ed35a1fe3ff66508.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 6",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/328b967c5b544b48f7acd8e42f2f05d355501f2a.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 7",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7c7d6412dae7381d90517a6f3c0a30104d63062a.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 8",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/53386f68326a53798e776b48e81b32659424d6d3.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 9",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/9e3383a60ab67d5988ac2144fec58a34677c52b2.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 10",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/b4fcc1ea76d19ae86033ed687613f78297ee6069.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Inapplicable Example 11",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/6b811d065fc243c2c94002f315891791e181d518.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/fd32eba89caf3d650173b950eca075414f205494.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/18adb94ce561c2d1f29dec32d91f3dd39a8e45b2.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/337477ac8e969c4d134079babf891b0f1fd33eba.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "à vérifier",
+  "axe": "rien",
+  "preuve": "le mouvement continue après 5 s ; aucun bouton pour l’arrêter",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/a17f7d747d85f4a7e1f071b6278e7234e445ac13.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Passed Example 5",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/9f538bf383d5cffaacb52ef47102b7b00ac9b5f4.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "le mouvement continue après 5 s ; aucun bouton pour l’arrêter",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/8f0a05348afb0a218f3934157dad1b4d1673ea6a.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "plus rien ne bouge après 5 secondes",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/37668beb45f00408309f73569e36e63dc9327620.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "plus rien ne bouge après 5 secondes",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/7e37318b6f7708dd98b0a86e72c501eeaf6ef721.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Inapplicable Example 3",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "le mouvement dure plus de 5 s, mais ce bouton l’arrête vraiment",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/49cc7da7458fa7eb1033fc6e0f12e4a6a6d70803.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Inapplicable Example 4",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "plus rien ne bouge après 5 secondes",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/5345dc33f3218e816b0ef0ce8fd62985ef2a71ce.html"
+ },
+ {
+  "regle": "efbfc7",
+  "titre": "Inapplicable Example 5",
+  "attendu": "inapplicable",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "le mouvement continue après 5 s ; aucun bouton pour l’arrêter",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/efbfc7/0d1564a1311c77d8693a9f839e1d752df501d441.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "on en sort avec Tab ou Maj+Tab",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/96eb4b26010e8c598cb659108dbc34ca0abd82f9.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "on en sort avec Tab ou Maj+Tab",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/fb76f71a94bf95f5cfef22f3db6655e7b0a57b0c.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/4b93a866e14ad4c9ed8efa13c080a1e05350fa2f.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "on n’en sort qu’avec Control+m, et la page l’annonce",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/ab24c77ed9daefc8fa1650aedf0d1c6438460243.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 5",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "on n’en sort qu’avec Control+m, et la page l’annonce",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/e3902f01b8589702925be6d97f9542895ef3c76d.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 6",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "on n’en sort qu’avec Control+m, et la page l’annonce",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/b92b5214d2b2214b89fb9812b389536759701790.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Passed Example 7",
+  "attendu": "passed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/d2f5325f3fd5ddde38cd677a5ca36ba0d762fb84.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/f5ea9fd3b681971b2af4953fae9bb2d319a203c6.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Failed Example 2",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/0ec0e93e7f8ffca39e1eb58a4a8503f1bd4cb145.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Failed Example 3",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "on n’en sort qu’avec Control+m, et rien ne l’annonce",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/7dcc4ae00712889d448ecbcba200e032dca59bf0.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Failed Example 4",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "on n’en sort qu’avec Control+m, et rien ne l’annonce",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/8fba3918b361f251dab4c19bec8eddc5624218ee.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Failed Example 5",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "ni Tab, ni Maj+Tab, ni Échap ne permettent d’en sortir",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/62fd24e73ea55f55ad45de392128a816a6f03526.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/16dddd8ac5c419caba2c709b1b1f49cc5759e63c.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/6e3dcc2f3612826dd3d8589c4e2951ad7a3e4dd7.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Inapplicable Example 3",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/9d47dcc67abbcb177876ce082ae073947cc7135d.html"
+ },
+ {
+  "regle": "80af7b",
+  "titre": "Inapplicable Example 4",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/80af7b/30ffb2991af4d1727223409c9f1235e44acc1c13.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 1",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/42e3322c82511e8b5df7ced0de580da73d48cee3.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 2",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/5eb51f191548caa164fc474a272f511493bd7b9c.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 3",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/8b11ae88e8b977839b56670eed8f1ff3ebae0fef.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/1370e47918de81be8896117540364bc18930eef4.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 5",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "48 touches essayées seules, aucune ne déclenche quoi que ce soit",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/c1666b2c31c9d1744fc630a19ffb78bdff741fcb.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Passed Example 6",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/73674bac916a769bcaeea593a84559a4559d5b9e.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Failed Example 1",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "rien",
+  "preuve": "agit sans focus sur un composant, et aucun réglage trouvé ne la désactive",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/5824a1b3c92824e9ac93f1ca91e743deb6ca795e.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Failed Example 2",
+  "attendu": "failed",
+  "labo": "à vérifier",
+  "axe": "rien",
+  "preuve": "un réglage désactive vraiment ces raccourcis, derrière le bouton « Open modal »",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/bd5c8ee943fe77cf5cd46ce0e810bd949b537050.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Inapplicable Example 1",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "48 touches essayées seules, aucune ne déclenche quoi que ce soit",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/7310b8cc841e92ccd85c6cf2899a460290da881f.html"
+ },
+ {
+  "regle": "ffbc54",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "48 touches essayées seules, aucune ne déclenche quoi que ce soit",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/ffbc54/25d6f835f76fe661574145391bb1286b063a5c84.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Passed Example 4",
+  "attendu": "passed",
+  "labo": "conforme",
+  "axe": "rien",
+  "preuve": "512 pixels changent nettement, 0 à peine",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/8f296b7a417523e9c769761dd41b703c75d90019.html"
+ },
+ {
+  "regle": "oj04fd",
+  "titre": "Inapplicable Example 2",
+  "attendu": "inapplicable",
+  "labo": "sans objet",
+  "axe": "rien",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/oj04fd/eb4f387bfa2459fb12dc5b0cbda478238b3eeeda.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Passed Example 7",
+  "attendu": "passed",
+  "labo": "sans objet",
+  "axe": "à vérifier",
+  "preuve": "",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/eb4bfbbeba4e803fef10ebad17427f32e306ae82.html"
+ },
+ {
+  "regle": "afw4f7",
+  "titre": "Failed Example 11",
+  "attendu": "failed",
+  "labo": "échec",
+  "axe": "échec",
+  "preuve": "contraste mesuré de 2.74 à 3.50 selon l’endroit, minimum exigé 4.5",
+  "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/8c33a0af471cc3c1abbb9f709afa6629b13daf3a.html"
+ }
+]
