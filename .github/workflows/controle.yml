@@ -1,0 +1,21 @@
+name: contrôle
+on:
+  push: { branches: [main] }
+  pull_request:
+permissions: { contents: read }
+jobs:
+  banc:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - run: npx playwright install --with-deps --only-shell chromium
+      - name: Banc de contrôle (53 cas)
+        run: npm run banc
+      - name: Démo (elle doit trouver des défauts)
+        run: |
+          code=0; node dist/cli.js --demo --ci || code=$?
+          test "$code" -eq 1

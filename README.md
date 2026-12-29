@@ -1,59 +1,103 @@
 # a11y-lab
 
-Recherche sur l'audit d'accessibilité assisté par IA. But : couvrir le plus possible des 126 critères web (292 tests) du [RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/), publié en version bêta le 17 décembre 2026, y compris ceux qu'aucun outil courant ne vérifie.
+**Un audit d'accessibilité qui essaie vraiment la page.** Il appuie sur les touches, clique, attend 20 heures simulées, filme les animations et mesure les couleurs affichées. À la fin : un rapport lisible, avec une preuve pour chaque défaut et une piste pour le corriger.
 
-## Principes
-1. **Essayer plutôt que lire le code.** Une sonde agit comme une personne (touche, clic, attente), puis observe ce qui a changé.
-2. **Une preuve par constat.** Ce qui a été fait, ce qui a été vu.
-3. **Le doute se dit.** Trois verdicts : `échec`, `conforme`, `à vérifier`.
-4. **Un juge extérieur.** Notre banc sert à développer ; le score qui compte vient de cas que nous n'avons pas écrits.
+Référentiels : [RGAA 5](https://rgaa5.accessibilite.numerique.gouv.fr/) (version bêta) et WCAG 2.2. Projet en développement.
 
-## Sondes
-| Sonde | Tests RGAA 5 | Idée |
-|---|---|---|
-| clavier | 7.4.2, 10.5.1, 10.6.1, 12.8.1 | vraies touches, bornes de sortie, photo avec et sans focus |
-| temps | 13.1.1 à 13.1.5 | 20 heures simulées en quelques secondes ; essaie vraiment le bouton « Prolonger » |
-| mouvement | 13.8.1 à 13.8.3, 13.9.1 | filme la page, mesure flashs et mouvements, vérifie que « Pause » arrête l'image |
-| gestes | 12.9.1, 13.14.1 | 48 touches essayées seules ; clic relâché hors de la cible |
-| couleurs | 3.1.7, 3.2.1 à 3.2.4 | contraste sur les pixels affichés (dégradés, photos, ombres) |
-| cohérence | 12.2.1, 12.3.2 | compare les pages d'un même site |
+![Début d'un rapport : 10 défauts à corriger, 0 à vérifier, 5 tests sans défaut détecté, puis le détail d'un contraste insuffisant](docs/rapport.png)
 
-22 tests sur 292, dans 13 critères sur 126. Un critère touché n'est pas un critère couvert en entier.
+## Démarrer
 
-## Mesures (29/12/2026)
+Il faut [Node.js](https://nodejs.org) 20 ou plus, et git. Puis, dans un terminal :
+
+```sh
+npx github:Evbrs/a11y-lab monsite.fr
+```
+
+C'est tout. Au premier lancement, l'outil télécharge son navigateur. Il trouve ensuite 5 pages du site, les audite et ouvre le rapport.
+
+Pas de site sous la main ? Essaie la démo, un petit site piégé :
+
+```sh
+npx github:Evbrs/a11y-lab --demo
+```
+
+> **Attention :** l'outil clique et tape dans les pages. Lance-le sur ton site, ou avec l'accord de son propriétaire. Par défaut, il bloque les envois de données au serveur (tout sauf GET, HEAD et OPTIONS). Les WebSockets et les liens qui agissent en GET ne sont pas bloqués.
+
+## Ce qu'il vérifie
+
+| | Exemples de défauts trouvés |
+|---|---|
+| **Clavier** | on reste coincé dans un champ ; on ne voit pas où on est ; un bandeau cache l'élément actif |
+| **Temps** | la session expire sans prévenir ; le bouton « Prolonger » ne prolonge rien |
+| **Mouvement** | flashs dangereux ; animation sans fin ; bouton « Pause » sans effet |
+| **Gestes** | une lettre tapée déclenche une action ; un clic ne peut pas être annulé |
+| **Couleurs** | texte illisible sur une photo ou un dégradé ; lien reconnaissable à sa seule couleur |
+| **Cohérence** | le menu ou l'aide change de place d'une page à l'autre |
+| **Code** | images sans alternative, champs sans étiquette… grâce à [axe-core](https://github.com/dequelabs/axe-core) |
+
+**Ce qu'il ne fait pas :** nos essais couvrent 22 des 292 tests du RGAA 5. Le rapport liste les critères qu'il reste à contrôler à la main. Un rapport sans défaut n'est donc pas une preuve de conformité.
+
+## Options
+
+```sh
+npx github:Evbrs/a11y-lab monsite.fr --pages 10              # plus de pages
+npx github:Evbrs/a11y-lab monsite.fr monsite.fr/contact      # exactement ces pages
+npx github:Evbrs/a11y-lab localhost:3000                     # site en développement
+```
+
+| Option | Effet |
+|---|---|
+| `--pages <n>` | nombre de pages à trouver, 5 par défaut |
+| `--sortie <dossier>` | où écrire les rapports, `rapports-a11y` par défaut |
+| `--ci` | code de sortie 1 s'il y a un défaut, et le rapport ne s'ouvre pas |
+| `--autoriser-envois` | laisse la page écrire sur le serveur : site de test seulement |
+
+Chaque audit donne trois fichiers : `.html` à lire, `.md` à coller dans un ticket, `.json` pour tes scripts (tous les constats).
+
+### Dans GitHub Actions
+
+```yaml
+- run: npx --yes playwright install-deps chromium
+- run: npx --yes github:Evbrs/a11y-lab https://monsite.fr --ci
+```
+
+### Avec Claude Code
+
+Le [skill `audit-rgaa`](.claude/skills/audit-rgaa/SKILL.md) lance l'outil, contrôle chaque défaut dans le navigateur, puis examine les critères restants. Pour l'installer :
+
+```sh
+git clone https://github.com/Evbrs/a11y-lab
+mkdir -p ~/.claude/skills && cp -R a11y-lab/.claude/skills/audit-rgaa ~/.claude/skills/
+```
+
+Ensuite, demande simplement : « audite l'accessibilité de monsite.fr ».
+
+## Est-ce fiable ?
+
+Mesuré sur 95 cas de test officiels du W3C, pour les six règles visées par nos essais :
+
 | | Défauts trouvés | Fausses alertes |
 |---|---|---|
-| Cas W3C (ACT), **premier passage** | 19/24 | 12/71 |
-| Cas W3C (ACT), après corrections | 23/24 | 3/71 |
-| axe-core, mêmes cas W3C | 12/24 | 0/71 |
-| Notre banc | 30/30 | 0/23 |
-| axe-core, notre banc | 2/30 | 0/23 |
+| Nos essais, premier passage | 19 sur 24 | 12 sur 71 |
+| Nos essais, après corrections | 23 sur 24 | 3 sur 71 |
+| axe-core seul | 12 sur 24 | 0 sur 71 |
 
-- Le premier passage est l'estimation la plus honnête : les corrections ont été faites en regardant ces cas. Il faudra un nouveau jeu jamais vu.
-- Six règles ACT seulement, choisies parce que les sondes les visent. Ce n'est pas un classement général face à axe, qui couvre bien d'autres règles.
-- Notre banc vise exprès ce qu'axe ne prétend pas vérifier.
-- axe est compté « trouvé » s'il signale une violation du même critère WCAG ; ses « à vérifier » ne comptent pas.
+Le premier passage est le chiffre le plus honnête, car les corrections ont été faites en regardant ces cas. Et ce n'est pas un classement : axe couvre beaucoup d'autres règles. [Méthode, limites et suite prévue](docs/recherche.md).
 
-L'essai sur deux vrais sites a révélé deux défauts invisibles sur les bancs (textes réservés aux lecteurs d'écran, défilement animé), corrigés et ajoutés à notre banc.
+## Contribuer
 
-Écarts restants avec le W3C : redirection `<meta>` après plus de 20 h (le RGAA 13.1.2 la veut immédiate) ; contenu animé seul sur sa page (le RGAA ne prévoit pas l'exception) ; deux boutons qui se renvoient le focus (le W3C admet la sortie vers le navigateur) ; réglage de raccourci caché derrière « Open modal » (classé « à vérifier »).
-
-## Usage
 ```sh
-npm install && npx playwright install chromium
-npm run audit -- https://exemple.fr https://exemple.fr/contact
-npm run banc
-npm run act      # demande act/testcases.json, depuis https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases.json
+git clone https://github.com/Evbrs/a11y-lab && cd a11y-lab
+npm install
+npm run demo     # auditer le site piégé
+npm run banc     # 53 cas de contrôle, environ 30 secondes
 ```
-**Les sondes cliquent et tapent.** À lancer sur son propre site ou avec accord, jamais dans une session connectée à de vraies données.
 
-## Suite
-| Outil prévu | Critères visés | Difficulté |
-|---|---|---|
-| Affichage : zoom 200 %, 320 px, espacement, orientation, cibles de 24 px | 10.4, 10.11 à 10.13, 13.10 | calcul |
-| Lecteur d'écran : écart entre ce qui se voit et ce qui s'entend | 7.1, 7.5, 10.2, 10.3, 10.8 | calcul + IA |
-| Médias : transcription de la bande-son comparée aux sous-titres | 4.1, 4.5 à 4.8, 4.12, 4.13 | IA |
-| Juge de sens : alternatives, liens, titres, étiquettes, avec preuves | 1.x, 2.2, 5.x, 6.2, 8.x, 9.x, 11.x | IA, stabilité à mesurer |
-| Formulaires : fautes volontaires, erreurs, ressaisie, annulation | 11.10 à 11.16 | essai + IA |
-| Outils d'édition et documents | 13.3 à 13.5, 15.x | essai + IA |
-| Entretien guidé, preuve à l'appui | 14.x, 16.4, 17.1 | dépend de l'organisme |
+Une fausse alerte ou un défaut manqué ? [Ouvre un ticket](https://github.com/Evbrs/a11y-lab/issues) avec le bout de page concerné. Chaque cas corrigé rejoint le banc de contrôle (`src/banc/cas.ts`).
+
+## Vie privée et licence
+
+L'audit se fait sur ton ordinateur : pas de compte, pas de mesure d'audience, aucun résultat envoyé. L'outil contacte seulement le site audité, GitHub (l'outil et la liste officielle des critères), npm et le serveur de téléchargement de Playwright.
+
+Code sous licence [MIT](LICENSE).

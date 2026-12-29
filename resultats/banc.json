@@ -309,7 +309,7 @@
   "defaut": true,
   "axe": "à vérifier",
   "labo": "échec",
-  "preuve": "contraste mesuré de 2.52 à 19.91 selon l’endroit, minimum exigé 4.5"
+  "preuve": "contraste mesuré : de 2,52:1 à 19,91:1 selon l’endroit ; minimum exigé 4,5:1"
  },
  {
   "id": "contraste-image",
@@ -317,7 +317,7 @@
   "defaut": true,
   "axe": "à vérifier",
   "labo": "échec",
-  "preuve": "contraste mesuré de 1.36 à 1.36 selon l’endroit, minimum exigé 4.5"
+  "preuve": "contraste mesuré : 1,35:1 ; minimum exigé 4,5:1"
  },
  {
   "id": "contraste-degrade-sombre",
@@ -325,7 +325,7 @@
   "defaut": false,
   "axe": "à vérifier",
   "labo": "conforme",
-  "preuve": "contraste mesuré de 15.72 à 20.75 selon l’endroit, minimum exigé 4.5"
+  "preuve": "contraste mesuré : de 15,71:1 à 20,74:1 selon l’endroit ; minimum exigé 4,5:1"
  },
  {
   "id": "contraste-voile",
@@ -333,7 +333,7 @@
   "defaut": false,
   "axe": "à vérifier",
   "labo": "conforme",
-  "preuve": "contraste mesuré de 13.77 à 13.97 selon l’endroit, minimum exigé 4.5"
+  "preuve": "contraste mesuré : de 13,77:1 à 13,96:1 selon l’endroit ; minimum exigé 4,5:1"
  },
  {
   "id": "texte-lecteur-ecran",
@@ -341,7 +341,7 @@
   "defaut": false,
   "axe": "rien",
   "labo": "conforme",
-  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5"
+  "preuve": "contraste mesuré : 21,00:1 ; minimum exigé 4,5:1"
  },
  {
   "id": "masque-defilement-anime",

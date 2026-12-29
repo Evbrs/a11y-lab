@@ -203,7 +203,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 12.63 à 12.63 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 12,63:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/fd406bedf0bb3bdc4c2a718f49a3dd0f7aaa7556.html"
  },
  {
@@ -212,7 +212,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "à vérifier",
-  "preuve": "contraste mesuré de 5.40 à 12.24 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 5,39:1 à 12,24:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/ab4691ef474d6263e9ceec824f07faa51a30112e.html"
  },
  {
@@ -221,7 +221,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "à vérifier",
-  "preuve": "contraste mesuré de 8.99 à 12.96 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 8,98:1 à 12,96:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/dc170fd015758b62d8e0141e086893a116ee724e.html"
  },
  {
@@ -230,7 +230,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 7.84 à 12.17 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 7,83:1 à 12,16:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/319a465113950b03502709ab573edf7deab59908.html"
  },
  {
@@ -239,7 +239,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 3.66 à 3.66 selon l’endroit, minimum exigé 3",
+  "preuve": "contraste mesuré : 3,65:1 ; minimum exigé 3:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/04344f745bd9bad51292748e7893f146c045aae4.html"
  },
  {
@@ -248,7 +248,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 3.66 à 3.66 selon l’endroit, minimum exigé 3",
+  "preuve": "contraste mesuré : 3,65:1 ; minimum exigé 3:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/aed692e9f0a1be5c87ef1de56afa8e23e14cc3ba.html"
  },
  {
@@ -266,7 +266,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 21,00:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/c7c09c1019dcf1d1c67183001b4d459dee7a87ff.html"
  },
  {
@@ -275,7 +275,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 12.63 à 12.63 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 12,63:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/66a3ba7bc0027a9556596e3c378c926a537c1901.html"
  },
  {
@@ -284,7 +284,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 9.40 à 9.40 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 9,39:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/173cb00f20c52f35970c322dedf7bc11450b70c1.html"
  },
  {
@@ -293,7 +293,7 @@
   "attendu": "passed",
   "labo": "conforme",
   "axe": "rien",
-  "preuve": "contraste mesuré de 21.00 à 21.00 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 21,00:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/668856825e6d3b4e480005acf97723c7b1004ba3.html"
  },
  {
@@ -302,7 +302,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 2.32 à 2.32 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 2,32:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/eaf0a926896f045a498073da42ea6263a4d6d36c.html"
  },
  {
@@ -311,7 +311,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "à vérifier",
-  "preuve": "contraste mesuré de 1.05 à 2.25 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 1,04:1 à 2,25:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/e8f3acb1dc814b8b815c69b7150cdea67d5bd98e.html"
  },
  {
@@ -320,7 +320,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "à vérifier",
-  "preuve": "contraste mesuré de 1.08 à 2.70 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 1,08:1 à 2,70:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/41afaa9b33287aba9c608c3466e2b164f57a02ed.html"
  },
  {
@@ -329,7 +329,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 2.12 à 2.12 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 2,12:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7b27adc8d5a8f07dca43b0f90806f40bc2a1b15b.html"
  },
  {
@@ -338,7 +338,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 2.11 à 2.11 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 2,10:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/7507c8139cfda2c482c394fe00aaaf69e15acabb.html"
  },
  {
@@ -347,7 +347,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 2.32 à 2.32 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 2,32:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/b1a65bd18381a1ea4ad3077fd98c50368947012c.html"
  },
  {
@@ -356,7 +356,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "à vérifier",
-  "preuve": "contraste mesuré de 2.30 à 4.23 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 2,29:1 à 4,23:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/bf47c65f2854b6ac100a6f700d354b243b069231.html"
  },
  {
@@ -365,7 +365,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 3,85:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/308839f424ef1d9dbb5aab0cd9079827ecb00895.html"
  },
  {
@@ -374,7 +374,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 3,85:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/a7d34d6d1dad765c7e444d3c3f63b18ca4742e9e.html"
  },
  {
@@ -383,7 +383,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 3.86 à 3.86 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : 3,85:1 ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/19123c99ec390011b87736827720d5e1e794bad2.html"
  },
  {
@@ -851,7 +851,7 @@
   "attendu": "failed",
   "labo": "échec",
   "axe": "échec",
-  "preuve": "contraste mesuré de 2.74 à 3.50 selon l’endroit, minimum exigé 4.5",
+  "preuve": "contraste mesuré : de 2,73:1 à 3,50:1 selon l’endroit ; minimum exigé 4,5:1",
   "url": "https://www.w3.org/WAI/content-assets/wcag-act-rules/testcases/afw4f7/8c33a0af471cc3c1abbb9f709afa6629b13daf3a.html"
  }
 ]

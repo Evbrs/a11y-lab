@@ -1,1 +1,51 @@
-{"name":"a11y-lab","version":"0.0.1","private":true,"type":"module","engines":{"node":">=20"},"devDependencies":{"@axe-core/playwright":"^4.13.0","@types/node":"^26.6.12","@types/pngjs":"^6.0.5","axe-core":"^4.14.1","playwright":"^1.66.1","pngjs":"^7.0.0","typescript":"^7.1.2"},"scripts":{"build":"tsc","banc":"tsc && node dist/banc/lance.js","act":"tsc && node dist/banc/act.js","audit":"tsc && node dist/audit.js"}}
+{
+  "name": "a11y-lab",
+  "version": "0.1.0",
+  "description": "Audit d'accessibilité RGAA 5 et WCAG 2.2 qui essaie vraiment la page : clavier, temps, mouvement, gestes, couleurs affichées.",
+  "license": "MIT",
+  "author": "Evan Barras (https://barras.dev)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Evbrs/a11y-lab.git"
+  },
+  "homepage": "https://github.com/Evbrs/a11y-lab#readme",
+  "bugs": "https://github.com/Evbrs/a11y-lab/issues",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "rgaa",
+    "wcag",
+    "audit",
+    "playwright",
+    "axe"
+  ],
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "a11y-lab": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "prepare": "tsc",
+    "build": "tsc",
+    "audit": "tsc && node dist/cli.js",
+    "demo": "tsc && node dist/cli.js --demo",
+    "banc": "tsc && node dist/banc/lance.js",
+    "act": "tsc && node dist/banc/act.js"
+  },
+  "dependencies": {
+    "@axe-core/playwright": "^4.13.0",
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pngjs": "^6.0.5",
+    "typescript": "^7.1.2"
+  }
+}
